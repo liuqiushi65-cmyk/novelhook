@@ -1,0 +1,76 @@
+{
+  "_meta": {
+    "tool": "工具二_滑窗事件标注",
+    "book_id": "8591343",
+    "book_title": "我的岳父是崇祯",
+    "channel_genre": "男频-历史穿越（明末·军校生驸马）",
+    "scanned_range": "第1-20章（约4.4万字）",
+    "window_params": "5章/窗，重叠1章",
+    "collected_at": "2026-06-13",
+    "core_setup": "现代军校生周世显穿越成明末最没用的驸马爷，凭现代军事素养在乱世建近代铁军",
+    "note": "前20章为建置期：阵斩八旗→面圣封官→募兵练凤威营→抄晋商，军事爽点为主。",
+    "candidate_count": 4
+  },
+  "windows": [
+    {
+      "book_id": "8591343", "window": "5-6",
+      "events": [{
+        "event_type": "强强对峙", "type_suggestion": null,
+        "location": "第6章，'十步远，周世显完成了装填，击发了火铳'附近",
+        "characters": ["周世显", "镶红旗兵"],
+        "one_line_summary": "穿越来的军校生驸马单枪匹马夜袭，用一杆火绳枪在五十步外狙杀、阵斩三个烧杀抢掠的八旗兵、救下明人女子",
+        "required_context": "周世显是穿越成大明废物驸马的现代军校生，独自出城杀鞑子。",
+        "not_standalone": false,
+        "info_gap_potential": "读者已知他有现代军事素养、算准了火枪对马弓的射程优势；八旗兵以为是手无寸铁的明狗——碾压反差",
+        "breakpoint_suggestion": "停在八旗骑兵纵马高速撞来、周世显单膝跪地稳稳扣下扳机的瞬间",
+        "highlight_quotes": ["阵斩两骑，他傲然肃立", "明……明狗！", "去你姥姥的！"],
+        "intensity": 4
+      }]
+    },
+    {
+      "book_id": "8591343", "window": "7-9",
+      "events": [{
+        "event_type": "身份揭露", "type_suggestion": null,
+        "location": "第7-8章，'此事怕是不妥，大人，来叙功的是……驸马爷'附近",
+        "characters": ["周世显", "骆养性", "崇祯"],
+        "one_line_summary": "锦衣卫为斩获八旗首级的'忠勇汉子'叙功，却惊觉来人竟是当朝驸马爷，惊动崇祯面圣、当场封从三品指挥同知可直奏君前",
+        "required_context": "周世显是没人看得起的废物驸马，却独自斩了三个八旗兵来叙功。",
+        "not_standalone": false,
+        "info_gap_potential": "读者已知斩首的就是这位'废物驸马'；锦衣卫和崇祯都没料到——身份反转",
+        "breakpoint_suggestion": "停在锦衣卫百户颤声说出'来叙功的是……驸马爷'、骆养性愣住的瞬间",
+        "highlight_quotes": ["此事怕是不妥，大人，来叙功的是……驸马爷", "谁？", "朕，最恨欺瞒"],
+        "intensity": 4
+      }]
+    },
+    {
+      "book_id": "8591343", "window": "9-10",
+      "events": [{
+        "event_type": "隐忍爆发", "type_suggestion": null,
+        "location": "第9-10章，周世显怒怼亲爹、向崇祯表忠'天下者，我们的天下'附近",
+        "characters": ["周世显", "周国辅", "崇祯"],
+        "one_line_summary": "周世显当面痛斥只想逃去江南的亲爹，又向崇祯立下'生逢乱世仍心向光明'的誓言，骂得身为重臣的父亲一句反驳都说不出",
+        "required_context": "周世显的亲爹是只想带家族逃命的大明重臣。",
+        "not_standalone": false,
+        "info_gap_potential": "读者已知周世显有挽救乱世的抱负与底牌；满朝（含其父）只当他是废物书生——格局反差",
+        "breakpoint_suggestion": "停在亲爹被骂得老脸铁青、一句反驳也说不出的瞬间",
+        "highlight_quotes": ["天下者，我们的天下。国家者，我们的国家！", "仍心向光明！"],
+        "intensity": 3
+      }]
+    },
+    {
+      "book_id": "8591343", "window": "12-20",
+      "events": [{
+        "event_type": "打脸反杀", "type_suggestion": null,
+        "location": "第20章，'本官，全都要。……抄！'附近",
+        "characters": ["周世显", "亢富", "李迁"],
+        "one_line_summary": "周世显揪住卖国晋帮首富的把柄，当场宣布把他富可敌国的票号'全都要'、率亲兵抄家充军费",
+        "required_context": "周世显要给新军筹军费，盯上了通敌卖国、富甲天下的晋帮首富。",
+        "not_standalone": false,
+        "info_gap_potential": "读者已知晋帮是通敌卖国团伙、抄得理直气壮；对方以为能花钱消灾——反杀",
+        "breakpoint_suggestion": "停在周世显冷笑'本官，全都要'、一挥手'抄'、亲兵拔刀冲进票号的瞬间",
+        "highlight_quotes": ["本官，全都要。", "抄！", "晋帮，晋帮。"],
+        "intensity": 3
+      }]
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "_meta": {
+    "tool": "工具二_滑窗事件标注",
+    "book_id": "8509562",
+    "book_title": "都市最狂医仙",
+    "channel_genre": "男频-现代修真（仙医重生·上门女婿逆袭）",
+    "scanned_range": "第1-20章（约4.6万字）",
+    "window_params": "5章/窗，重叠1章",
+    "collected_at": "2026-06-13",
+    "core_setup": "天龙大陆万药宗小药王重生成被全家当窝囊废的上门女婿，靠仙医手段逆袭",
+    "note": "前20章为建置期：医术神迹＋小医馆从0到爆火，全书级打脸高潮尚未到来，事件 intensity 多在3。",
+    "candidate_count": 4
+  },
+  "windows": [
+    {
+      "book_id": "8509562", "window": "1-3",
+      "events": [{
+        "event_type": "生死反转", "type_suggestion": null,
+        "location": "第2-3章，'再十五秒的时候，突然嘀嘀嘀的声音从心跳检测仪传出来'附近",
+        "characters": ["江宁", "林青竹"],
+        "one_line_summary": "医院束手无策的濒死小女孩，被'窝囊废'女婿江宁一掌灵力当场救活，惊呆所有医护",
+        "required_context": "江宁是被全家看不起的上门女婿，实为重生仙医。",
+        "not_standalone": false,
+        "info_gap_potential": "读者已知江宁是仙医、随手能救人；医院和老婆都当他是废物——医术神迹的反差",
+        "breakpoint_suggestion": "停在心跳仪'嘀嘀嘀'重新响起、护士惊呼'她活了'的瞬间",
+        "highlight_quotes": ["她活了！", "这家伙……竟然真的把那小姑娘救活了！"],
+        "intensity": 3
+      }]
+    },
+    {
+      "book_id": "8509562", "window": "4-5",
+      "events": [{
+        "event_type": "打脸反杀", "type_suggestion": null,
+        "location": "第4-5章，'江宁一个箭步突然冲过去，从赵大发的左侧口袋里掏出一张会所卡'附近",
+        "characters": ["江宁", "赵大发", "陈岚", "林青竹"],
+        "one_line_summary": "丈母娘当众要赶走女婿、情敌赵大发送礼示威，江宁一眼看穿赵大发肾虚、又从他兜里掏出会所VIP卡当众打脸",
+        "required_context": "江宁是被丈母娘嫌弃的上门女婿，赵大发是觊觎他老婆的有钱情敌。",
+        "not_standalone": false,
+        "info_gap_potential": "读者已知江宁是能一眼诊病的仙医；情敌以为能轻松羞辱废物女婿——反转打脸",
+        "breakpoint_suggestion": "停在江宁当众举起情怡轩VIP卡、赵大发脸瞬间扭曲的瞬间",
+        "highlight_quotes": ["你眼圈发黑，肤色暗黄……这分明就是肾虚症状！", "吆，还是情怡轩的vip贵宾卡啊！", "慢走，不送！"],
+        "intensity": 3
+      }]
+    },
+    {
+      "book_id": "8509562", "window": "13-17",
+      "events": [{
+        "event_type": "逆袭碾压", "type_suggestion": null,
+        "location": "第17章，'几个老太太坐在自己门前……我们都等你快一个多钟头了'附近",
+        "characters": ["江宁", "王胜", "林欣欣"],
+        "one_line_summary": "开张多日0生意、被街坊当骗子的小医馆，因一剂神药口碑炸开，一夜之间门口排起长队",
+        "required_context": "江宁的小医馆此前被当成卖假药、连续多天没一个客人。",
+        "not_standalone": false,
+        "info_gap_potential": "读者已知药是真神药；街坊还在等着看废物笑话——逆袭爆火的反差",
+        "breakpoint_suggestion": "停在江宁推开门、看见医馆门口黑压压排队人群的瞬间",
+        "highlight_quotes": ["我们都等你快一个多钟头了！", "穷嗖女婿，这是要逆转大翻身啊！！"],
+        "intensity": 3
+      }]
+    },
+    {
+      "book_id": "8509562", "window": "18-20",
+      "events": [{
+        "event_type": "身份揭露", "type_suggestion": null,
+        "location": "第19-20章，丈母娘陈岚亲眼看到废物女婿医馆排长队处",
+        "characters": ["陈岚", "林青竹", "江宁"],
+        "one_line_summary": "一直骂女婿是废物的丈母娘，亲眼撞见他的小医馆火爆排队，震惊到不敢相信、硬猜是女儿在背后帮忙",
+        "required_context": "丈母娘一向认定上门女婿是靠女人养的废物。",
+        "not_standalone": false,
+        "info_gap_potential": "读者已知是江宁真本事；丈母娘死活不信、归功于女儿——认知差打脸",
+        "breakpoint_suggestion": "停在丈母娘看着长队、喃喃'一个废物女婿怎么可能'的瞬间",
+        "highlight_quotes": ["这么多人？？？", "一个废物女婿，怎么可能把医馆做那么火！"],
+        "intensity": 2
+      }]
+    }
+  ]
+}

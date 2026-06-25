@@ -1,0 +1,63 @@
+# 模型路由配置。管理台 /models 可视化编辑本文件；每步独立 profile(m_*)，互不影响。
+# providers=厂商接入 / profiles=每步模型槽 / steps=步骤→profile / overrides=按频道·书覆盖。
+
+providers:
+  apimart:
+    base_url: https://api.apimart.ai/v1
+    api_key_env: APIMART_API_KEY
+  deepseek:
+    base_url: https://api.deepseek.com/v1
+    api_key_env: DEEPSEEK_API_KEY
+  moonshot:
+    base_url: https://api.moonshot.cn/v1
+    api_key_env: MOONSHOT_API_KEY
+  dashscope:
+    base_url: https://dashscope.aliyuncs.com/compatible-mode/v1
+    api_key_env: DASHSCOPE_API_KEY
+  volc:
+    base_url: https://ark.cn-beijing.volces.com/api/v3
+    api_key_env: ARK_API_KEY
+  anthropic:
+    base_url: https://api.anthropic.com/v1
+    api_key_env: ANTHROPIC_API_KEY
+profiles:
+  m_decompose:
+    provider: apimart
+    model: claude-sonnet-4-6
+    temperature: 0.2
+    max_tokens: 1500
+  m_locate:
+    provider: apimart
+    model: claude-sonnet-4-6
+    temperature: 0.1
+    max_tokens: 3000
+  m_extract:
+    provider: apimart
+    model: claude-sonnet-4-6
+    temperature: 0.2
+    max_tokens: 2000
+  m_rewrite:
+    provider: apimart
+    model: claude-opus-4-8
+    temperature: 0.7
+    max_tokens: 1500
+  m_critique:
+    provider: anthropic
+    model: claude-opus-4-8
+    temperature: 0.4
+    max_tokens: 1500
+  m_judge:
+    provider: apimart
+    model: gpt-5.5
+    temperature: 0.0
+    max_tokens: 12000
+steps:
+  decompose: m_decompose
+  locate: m_locate
+  extract: m_extract
+  rewrite: m_rewrite
+  critique: m_critique
+  judge: m_judge
+overrides:
+  by_channel: {}
+  by_book: {}

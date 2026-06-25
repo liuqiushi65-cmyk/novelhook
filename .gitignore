@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+*.db-journal
+*.db-wal
+webui/示例.db
+review/示例.db

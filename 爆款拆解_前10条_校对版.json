@@ -1,0 +1,266 @@
+{
+  "_meta": {
+    "tool": "工具一_爆款文案拆解",
+    "batch": "前10条校对批",
+    "source": "起量素材.xlsx / sheet「小说素材知识库」",
+    "collected_at": "2026-06-13",
+    "total_in_source": 61,
+    "processed": 10,
+    "duplicate_warning": "文案2 与 文案3 内容完全重复，是同一条素材（建议源表去重，实际唯一素材约60条）。",
+    "review_focus": "重点核对 hook_type 归类是否符合团队直觉、hook_skeleton 抽象粒度是否可复用。带 _review_note 的条目为边界判断，请优先确认口径。",
+    "review_status": "前10条已人工校对完成（2026-06-13）。改判2条：文案7 代入式→规则颠覆式；文案9 对话开场式→后果前置式。其余8条确认。校准规则见同目录『拆解口径校准规则.md』。",
+    "open_item": "无。文案4 第二爽点已定名『萌系治愈』并补入爽点词表。"
+  },
+  "items": [
+    {
+      "copy_id": "1",
+      "hook_type": "悬念式",
+      "hook_type_suggestion": null,
+      "hook_sentence": "爸爸在我婚前就说，找了个会计出身的老婆，你以后一定要抓住自己的钱包。我当时只以为他是在和我说笑。",
+      "hook_skeleton": "[长辈]在[关键节点]就警告过，[针对配偶职业的忠告]，我当时只以为[轻视/误解]。",
+      "shuang_points": ["隐忍爆发", "极限拉扯"],
+      "channel_genre": "男频-都市婚恋",
+      "info_gap": {
+        "revealed": "妻子用离岸信托完全掌控丈夫全部资产，连每月给亲妈2000元都按『C级支出』否决。",
+        "concealed": "丈夫拿到反洗钱顾问名片后会如何夺回资产控制权、反击老婆。",
+        "exists": true
+      },
+      "breakpoint": "停在丈夫被智能门锁反锁家中、妻子冷声让他『乖乖睡觉明早飞苏黎世签字』，他站在黑暗里听见自己心跳——困局最深、反击未启的一刻最憋屈。",
+      "rhythm": {
+        "avg_sentence_length": 15,
+        "has_repetition": true,
+        "colloquial_level": "中"
+      },
+      "perspective": "第一人称代入",
+      "cta_style": "悬念自然引导（停在最憋屈处，逼观众追更）",
+      "notable_technique": "用『会计/信托/C级支出/年度预算』等冷专业术语把情感冷暴力具象成财务控制，陌生化制造新鲜的窒息感。",
+      "collected_at": "2026-06-13",
+      "_review_note": "【已校对·确认】悬念式。长辈预警伏笔型→悬念式。选题洞察：夫妻财务纠纷是长青热点题材。"
+    },
+    {
+      "copy_id": "2",
+      "hook_type": "反差式",
+      "hook_type_suggestion": null,
+      "hook_sentence": "班有四大美女，我们班有四大丑逼，我的同桌是四大丑逼之一。",
+      "hook_skeleton": "[班级/群体]有[正面排行榜]，也有[负面排行榜]，我身边的[关系人]正是[负面排行]之一。",
+      "shuang_points": ["误会爆发", "极限拉扯"],
+      "channel_genre": "男频-校园",
+      "info_gap": {
+        "revealed": "我被全班默认和『四大丑逼』之一的林可儿成了情侣，我极力想撇清却越描越黑。",
+        "concealed": "生日宴上突然推门走进来的林可儿会带来什么反转（真实身份/样貌的打脸）。",
+        "exists": true
+      },
+      "breakpoint": "停在生日宴切蛋糕时包厢门被推开、林可儿走进来的瞬间，留白其登场带来的反转。",
+      "rhythm": {
+        "avg_sentence_length": 14,
+        "has_repetition": true,
+        "colloquial_level": "高"
+      },
+      "perspective": "第一人称代入",
+      "cta_style": "悬念自然引导（断在登场反转前）",
+      "notable_technique": "用『四大美女/四大丑逼』民间排行榜式标签开场，一句话建立人物关系网与身份反差。",
+      "collected_at": "2026-06-13",
+      "_review_note": "与文案3完全重复（同一素材）。hook_type 介于『反差式』与『数字冲击式』；判反差式（美女/丑逼身份对照是主），请确认。"
+    },
+    {
+      "copy_id": "3",
+      "hook_type": "反差式",
+      "hook_type_suggestion": null,
+      "hook_sentence": "班有四大美女，我们班有四大丑逼，我的同桌是四大丑逼之一。",
+      "hook_skeleton": "[班级/群体]有[正面排行榜]，也有[负面排行榜]，我身边的[关系人]正是[负面排行]之一。",
+      "shuang_points": ["误会爆发", "极限拉扯"],
+      "channel_genre": "男频-校园",
+      "info_gap": {
+        "revealed": "我被全班默认和『四大丑逼』之一的林可儿成了情侣，我极力想撇清却越描越黑。",
+        "concealed": "生日宴上突然推门走进来的林可儿会带来什么反转（真实身份/样貌的打脸）。",
+        "exists": true
+      },
+      "breakpoint": "停在生日宴切蛋糕时包厢门被推开、林可儿走进来的瞬间，留白其登场带来的反转。",
+      "rhythm": {
+        "avg_sentence_length": 14,
+        "has_repetition": true,
+        "colloquial_level": "高"
+      },
+      "perspective": "第一人称代入",
+      "cta_style": "悬念自然引导（断在登场反转前）",
+      "notable_technique": "用『四大美女/四大丑逼』民间排行榜式标签开场，一句话建立人物关系网与身份反差。",
+      "collected_at": "2026-06-13",
+      "_review_note": "⚠️ 与文案2完全重复，是同一条素材，建议源表去重后只保留一条。"
+    },
+    {
+      "copy_id": "4",
+      "hook_type": "规则颠覆式",
+      "hook_type_suggestion": null,
+      "hook_sentence": "搬进新家后，我被拉入了一个奇怪的群聊，群里的人喜欢假装成动物交流，我每天津津有味的窥屏，却从不发言。",
+      "hook_skeleton": "[搬迁/进入新环境]后，我被拉进一个[反常社群]，群里的人[看似扮演的怪异行为]，我[旁观窥屏]却从不参与。",
+      "shuang_points": ["身份揭露", "萌系治愈"],
+      "channel_genre": "女频-悬疑脑洞",
+      "info_gap": {
+        "revealed": "群里『假装动物』的成员其实可能就是小区里真正的动物，橘猫真上门捕鼠印证了这点。",
+        "concealed": "这个群的真相到底是什么、主角会被卷入什么。",
+        "exists": true
+      },
+      "breakpoint": "停在橘猫真的上门捕鼠、坐实『群友是真动物』的瞬间，留白整个设定背后的真相。",
+      "rhythm": {
+        "avg_sentence_length": 13,
+        "has_repetition": true,
+        "colloquial_level": "高"
+      },
+      "perspective": "第一人称代入",
+      "cta_style": "悬念自然引导（设定真相留白）",
+      "notable_technique": "把『群聊扮演动物』的网络梗坐实为奇幻设定，日常窥屏的代入感叠加反转揭示。",
+      "collected_at": "2026-06-13",
+      "_review_note": "【已校对·确认】shuang_points 第二项定名『萌系治愈』并已补入爽点词表（Alice 确认重要）。频道按治愈萌系归女频，可能需按投放数据修正。"
+    },
+    {
+      "copy_id": "5",
+      "hook_type": "对话开场式",
+      "hook_type_suggestion": null,
+      "hook_sentence": "出国申请截止前一晚，班级群里炸开了锅，天舟哥，你怎么把留学申请改到英国了？你不是要和许攸一起去法国吗？",
+      "hook_skeleton": "[关键截止时点]，[群体]炸开了锅，[旁观者质问主角]，你不是要和[TA]一起[原定共同目标]吗？",
+      "shuang_points": ["追妻火葬场", "隐忍爆发"],
+      "channel_genre": "女频-青春校园",
+      "info_gap": {
+        "revealed": "周星宇笃定许攸有分离焦虑会盲目跟随，擅自把两人志愿改到英国且不告知。",
+        "concealed": "许攸其实没有分离焦虑、早有自己的规划，会坚定放弃他——周星宇尚不知情。",
+        "exists": true
+      },
+      "breakpoint": "停在许攸关掉申请表、擦干眼泪坚定选择自己未来的转身处，留白周星宇发现被『反向抛弃』的后续打脸。",
+      "rhythm": {
+        "avg_sentence_length": 16,
+        "has_repetition": true,
+        "colloquial_level": "中"
+      },
+      "perspective": "第一人称代入",
+      "cta_style": "悬念自然引导（断在转身、火葬场未启）",
+      "notable_technique": "用群聊旁观者的起哄逐层放大男主的傲慢自负，反衬女主隐忍后的反转爆发力。",
+      "collected_at": "2026-06-13",
+      "_review_note": "【已校对·确认】对话开场式。开场即纯对白（群聊质问）→对话开场式。"
+    },
+    {
+      "copy_id": "6",
+      "hook_type": "反差式",
+      "hook_type_suggestion": null,
+      "hook_sentence": "当今皇帝最听不得有人夸她宫赏不吝，只因他登基后做的第一件事就是封相府嫡女赵若盈为后，而陪她从皇子厮杀到皇位的正妃，却只得了贵妃之位。",
+      "hook_skeleton": "[掌权者]最忌讳[某种夸赞]，只因[TA上位后做的反常之举]，而[付出最多的人]却[只得到最低的回报]。",
+      "shuang_points": ["追妻火葬场", "极限拉扯"],
+      "channel_genre": "女频-宫斗",
+      "info_gap": {
+        "revealed": "陪皇帝打天下的正妃被冷落只封贵妃，她却异常平静顺从。",
+        "concealed": "她体内有假死药、五日后将诈死离宫去找江南青梅沈清河——皇帝并不知情。",
+        "exists": true
+      },
+      "breakpoint": "停在她平静缝制送给皇后的雪狐披风、心里倒数假死药发作的日子，留白诈死出逃与帝王的后知后觉。",
+      "rhythm": {
+        "avg_sentence_length": 15,
+        "has_repetition": true,
+        "colloquial_level": "中"
+      },
+      "perspective": "第一人称代入",
+      "cta_style": "悬念自然引导（出逃计划留白）",
+      "notable_technique": "表面是失宠隐忍的惨剧，实则女主已握『假死药』主动权，用顺从表象反向铺垫离场爽感与帝王悔意。",
+      "collected_at": "2026-06-13",
+      "_review_note": "【已校对·确认】反差式。关键口径：付出与回报/封赏的落差=反差式（不归悬念式）。"
+    },
+    {
+      "copy_id": "7",
+      "hook_type": "规则颠覆式",
+      "hook_type_suggestion": null,
+      "hook_sentence": "到大明你取了全天下最丑的女人为妻，并且一生只能有这一个妻子。",
+      "hook_skeleton": "穿越到[朝代/世界]，你[被迫接受的极端反常设定]，并且[附加的苛刻限制]。",
+      "shuang_points": ["金手指觉醒", "逆袭碾压"],
+      "channel_genre": "男频-穿越历史",
+      "info_gap": {
+        "revealed": "你靠『甜蜜恋爱系统』专挑高身份女子绑定刷积分，郡主日后升公主可触发百倍暴击。",
+        "concealed": "招婿考验的具体关卡、郡主毁容的真容、你能否过朱高煦这一关。",
+        "exists": true
+      },
+      "breakpoint": "停在朱高煦考验式地沉默喝茶、下人查清你农户身世的当口，留白考验结果与娶郡主的金手指收益。",
+      "rhythm": {
+        "avg_sentence_length": 17,
+        "has_repetition": true,
+        "colloquial_level": "中"
+      },
+      "perspective": "第一人称代入",
+      "cta_style": "悬念自然引导（考验结果留白）",
+      "notable_technique": "用第二人称『你』+系统积分机制，把『娶丑妻』逆转成高回报投资，强代入与金手指双钩并用。",
+      "collected_at": "2026-06-13",
+      "_review_note": "【已校对·改判】原判代入式→改为规则颠覆式。口径：第二人称『你』不单列、不作为代入式判据；存在违背常识的设定（娶全天下最丑女人+一生一妻）时优先判规则颠覆式。"
+    },
+    {
+      "copy_id": "8",
+      "hook_type": "悬念式",
+      "hook_type_suggestion": null,
+      "hook_sentence": "得知余生要回国的消息时，我正跟陆羽宅在家里刷剧，我们的共友群里不停刷着这条消息。",
+      "hook_skeleton": "得知[前任/旧人]要[回归]时，我正和[现任]一起[日常恩爱场景]，[消息源]不停刷着这件事。",
+      "shuang_points": ["虐点暴击", "极限拉扯"],
+      "channel_genre": "女频-都市虐恋",
+      "info_gap": {
+        "revealed": "男友陆羽一遇前任余生的事就发呆失神、藏不住，女主全看在眼里。",
+        "concealed": "陆羽对余生是否旧情未了、那通被余生接起的电话意味着什么。",
+        "exists": true
+      },
+      "breakpoint": "停在女主冒雨腹痛、拨通男友电话却是前任余生接听、对方喊出『沈诺？』的瞬间，留白这通电话的真相。",
+      "rhythm": {
+        "avg_sentence_length": 15,
+        "has_repetition": false,
+        "colloquial_level": "中"
+      },
+      "perspective": "第一人称代入",
+      "cta_style": "悬念自然引导（电话真相留白）",
+      "notable_technique": "用『男友的微表情/发呆』细节让女主与观众先于剧情察觉危机，营造猜疑链的窒息感。",
+      "collected_at": "2026-06-13",
+      "_review_note": null
+    },
+    {
+      "copy_id": "9",
+      "hook_type": "后果前置式",
+      "hook_type_suggestion": null,
+      "hook_sentence": "低血糖吃了男友一口吐司，他连带餐盘一并丢进垃圾桶，我目光呆滞，问他，我给你做了八年的饭，难道我低血糖发作都不配吃一口你做早餐吗？",
+      "hook_skeleton": "[我因正当理由]动了[伴侣的东西]，他却[极端冷酷的反应]，我质问，我[长期付出]，难道[最基本的需求]都不配吗？",
+      "shuang_points": ["隐忍爆发", "追妻火葬场"],
+      "channel_genre": "女频-都市虐恋",
+      "info_gap": {
+        "revealed": "男友长期偏袒白月光姜萌、对女主施加冷暴力，女主开始无声决裂（取消置顶、剪碎婚纱）。",
+        "concealed": "女主接下来如何彻底离开/反击，男主何时醒悟。",
+        "exists": true
+      },
+      "breakpoint": "停在电梯卡顿陷入黑暗、女主借手电看见男友搂着姜萌的画面，留白决裂的正式爆发。",
+      "rhythm": {
+        "avg_sentence_length": 16,
+        "has_repetition": false,
+        "colloquial_level": "中"
+      },
+      "perspective": "第一人称代入",
+      "cta_style": "悬念自然引导（决裂爆发留白）",
+      "notable_technique": "用『取消置顶/剪碎婚纱/不再秒回』等克制的离开动作替代哭闹，以静制动制造张力。",
+      "collected_at": "2026-06-13",
+      "_review_note": "【已校对·改判】原判对话开场式→改为后果前置式。口径：开场先抛出冲击性事件/极端行为（餐盘丢垃圾桶）即便带对白，也算后果前置式；对话开场式仅限『纯一句冲击对白』开场（对照文案5）。"
+    },
+    {
+      "copy_id": "10",
+      "hook_type": "后果前置式",
+      "hook_type_suggestion": null,
+      "hook_sentence": "第一次叫了未婚妻一声嫂子后，他后悔了。原来他一直都知道，在他失明时，陪着他的人是我，而不是哥哥。",
+      "hook_skeleton": "第一次[身份转变的称呼/动作]后，他后悔了——原来他一直都知道，[关键真相被颠倒的事实]。",
+      "shuang_points": ["重生复仇", "追妻火葬场"],
+      "channel_genre": "女频-重生",
+      "info_gap": {
+        "revealed": "女主重生，前世替失明的宋文庆付出却被父母偷换身份、功劳记到哥哥头上，这世决定干脆放手离开。",
+        "concealed": "宋文庆/男方何时得知真相、女主放手后众人如何后悔追悔。",
+        "exists": true
+      },
+      "breakpoint": "开篇以『他后悔了』预叙倒钩，断点落在女主干脆答应离开、父母反而不信的反差处，留白放手后的火葬场。",
+      "rhythm": {
+        "avg_sentence_length": 16,
+        "has_repetition": true,
+        "colloquial_level": "中"
+      },
+      "perspective": "第一人称代入",
+      "cta_style": "悬念自然引导（火葬场后续留白）",
+      "notable_technique": "开篇用『未来后悔』的预叙倒钩+重生这世主动放手，把虐恋直接拉满到追妻火葬场预期。",
+      "collected_at": "2026-06-13",
+      "_review_note": "【已校对·确认】后果前置式。先抛『他后悔了』的结果倒逼追问→后果前置式。"
+    }
+  ]
+}

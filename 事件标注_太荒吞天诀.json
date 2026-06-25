@@ -1,0 +1,75 @@
+{
+  "_meta": {
+    "tool": "工具二_滑窗事件标注",
+    "book_id": "7996156",
+    "book_title": "太荒吞天诀",
+    "channel_genre": "男频-东方玄幻（重生仙帝·赘婿打脸）",
+    "scanned_range": "第1-20章（约5.9万字）",
+    "window_params": "5章/窗，重叠1章",
+    "collected_at": "2026-06-13",
+    "core_setup": "十大仙帝之一重生成被全城耻笑的徐家上门女婿（废物/败家子），扮猪吃虎一路打脸",
+    "candidate_count": 4
+  },
+  "windows": [
+    {
+      "book_id": "7996156", "window": "3-6",
+      "events": [{
+        "event_type": "打脸反杀", "type_suggestion": null,
+        "location": "第5章，'什么叫霸道？这就是霸道，想要吞并丹方，翻脸比翻书都快'附近",
+        "characters": ["柳无邪", "霍大师", "雷涛"],
+        "one_line_summary": "丹宝阁炼丹师想白吞赘婿的丹方，反诬陷丹方是假的赶他走，柳无邪当场戳穿、反客为主拿下分成合作",
+        "required_context": "柳无邪是被全城当废物的赘婿，拿一张珍贵丹方上门合作。",
+        "not_standalone": false,
+        "info_gap_potential": "读者已知丹方是真、柳无邪深不可测，丹宝阁却当他是好欺负的废物——打脸落差",
+        "breakpoint_suggestion": "停在柳无邪拍掌冷笑、点破对方'想吞丹方才装假'的瞬间",
+        "highlight_quotes": ["什么叫霸道？这就是霸道，想要吞并丹方，翻脸比翻书都快", "啪啪啪……柳无邪突然拍掌"],
+        "intensity": 3
+      }]
+    },
+    {
+      "book_id": "7996156", "window": "11-13",
+      "events": [{
+        "event_type": "打脸反杀", "type_suggestion": null,
+        "location": "第12章，'你确定这把长刀从徐家兵器坊所购？'附近",
+        "characters": ["柳无邪", "刀疤虎", "徐凌雪"],
+        "one_line_summary": "雇佣兵砸徐家兵器坊、诬陷徐家兵器是残次品，柳无邪当众戳穿断刀根本不是徐家造的、砍断刀疤虎手臂逼出幕后是田家",
+        "required_context": "对手雇人砸赘婿岳父家的兵器坊，想搞垮徐家生意、栽赃质量差。",
+        "not_standalone": false,
+        "info_gap_potential": "读者已知刀是栽赃的假货、柳无邪能验明，围观者还以为徐家理亏——反转打脸",
+        "breakpoint_suggestion": "停在柳无邪一刀砍断刀疤虎手臂、冷声逼问幕后主使的瞬间",
+        "highlight_quotes": ["你确定这把长刀从徐家兵器坊所购？", "你成功激怒我了！", "他的整条右臂，齐根而断"],
+        "intensity": 4
+      }]
+    },
+    {
+      "book_id": "7996156", "window": "17-20",
+      "events": [{
+        "event_type": "打脸反杀", "type_suggestion": null,
+        "location": "第18-20章，斗兽豪赌'每一次都是最后时刻翻盘'附近",
+        "characters": ["柳无邪", "万卓然", "万不同"],
+        "one_line_summary": "万家当众逼赘婿拿百万家底赌斗兽、专挑稳赢的猛兽，柳无邪靠暗中驭兽（真气化音）让必败的弱兽连续翻盘，碾压万家",
+        "required_context": "全城当柳无邪是废物，万家逼他赌斗兽，赌注百万金币，想坑死他。",
+        "not_standalone": false,
+        "info_gap_potential": "读者已知柳无邪在暗中用驭兽术操控妖兽，万家以为稳赢——连环逆转打脸",
+        "breakpoint_suggestion": "停在万家眼看又要输、狗急跳墙偷偷给妖兽喂下作弊红丹的瞬间",
+        "highlight_quotes": ["这不可能！", "每一次都是最后时刻翻盘，太诡异了", "一枚诡异的红色丹药，凌空飞出去"],
+        "intensity": 5
+      }]
+    },
+    {
+      "book_id": "7996156", "window": "15-16",
+      "events": [{
+        "event_type": "打脸反杀", "type_suggestion": null,
+        "location": "第16章 强横打脸，田家当众羞辱赘婿处",
+        "characters": ["柳无邪", "田弘", "田野泉", "松陵"],
+        "one_line_summary": "百妖会上田家万家当众嘲讽赘婿是废物，柳无邪强势反打、松家小胖子替他出头",
+        "required_context": "赘婿陪妻子赴百妖会，被对手两家当众围攻嘲讽。",
+        "not_standalone": false,
+        "info_gap_potential": "读者已知柳无邪实力深藏，嘲讽他的人即将被打脸",
+        "breakpoint_suggestion": "停在柳无邪一缕杀气给三人'打上死亡标签'的瞬间",
+        "highlight_quotes": ["这种废物活在世上都是浪费空气", "一缕杀气，从柳无邪的眼眸之中迸射出去"],
+        "intensity": 3
+      }]
+    }
+  ]
+}

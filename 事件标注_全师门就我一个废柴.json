@@ -1,0 +1,75 @@
+{
+  "_meta": {
+    "tool": "工具二_滑窗事件标注",
+    "book_id": "8616489",
+    "book_title": "全师门就我一个废柴",
+    "channel_genre": "女频-玄幻女强（穿越替嫁·扮猪吃虎大女主）",
+    "scanned_range": "第1-20章（约4.3万字）",
+    "window_params": "5章/窗，重叠1章",
+    "collected_at": "2026-06-13",
+    "core_setup": "重生穿越成被卖去替嫁的炼气一层废灵根'小废柴'，实为深藏魔道真言的狠人，惊艳反杀、考核碾压、被六个天才师兄宠",
+    "candidate_count": 4
+  },
+  "windows": [
+    {
+      "book_id": "8616489", "window": "1-4",
+      "events": [{
+        "event_type": "打脸反杀", "type_suggestion": null,
+        "location": "第2-3章，'忽的站了起来，以迅雷不及掩耳之势将拇指按在了顾文莲的额头上：魂缚！'附近",
+        "characters": ["顾清汐", "顾文莲", "袁长老", "顾家家主"],
+        "one_line_summary": "替嫁洞房夜被亲姐拿刀挑衅、被亲爹卖给老长老当采补炉鼎，炼气一层的'废柴'反手魂缚亲姐、又反杀筑基三层的采补长老",
+        "required_context": "女主穿越成被卖去替嫁、人人可欺的炼气一层废灵根少女。",
+        "not_standalone": false,
+        "info_gap_potential": "读者已知她深藏魔道真言、是扮猪吃虎的狠人；姐姐和长老都当她是任人宰割的废物——惊艳反杀的反差",
+        "breakpoint_suggestion": "停在女主无声一笑、拇指按上亲姐额头低喝'魂缚'、对方僵住不可置信的瞬间",
+        "highlight_quotes": ["新郎老当益壮，被吸干之前还能让你无比销魂", "魂缚！", "炼气一层的小废柴居然反杀了筑基三层的强者"],
+        "intensity": 5
+      }]
+    },
+    {
+      "book_id": "8616489", "window": "9-18",
+      "events": [{
+        "event_type": "逆袭碾压", "type_suggestion": null,
+        "location": "第18章，'我选尼玛个大头鬼！顾清汐怒喝一声，拔出剑就冲老者猛然挥出'附近",
+        "characters": ["顾清汐", "天清宗众峰主", "陆天瑜"],
+        "one_line_summary": "被嫌弃废灵根的女主在天清宗收徒考核上一路惊艳碾压（问心放水、木棍御剑气、一剑过关），看不起她的峰主们当场争抢收徒",
+        "required_context": "女主顶着'水火相冲废灵根、修炼走不远'的标签来参加天清宗考核。",
+        "not_standalone": false,
+        "info_gap_potential": "读者已知她是深藏不露的天才；峰主们先嫌她灵根差、转头疯抢——打脸反差",
+        "breakpoint_suggestion": "停在女主一剑劈出长沟、考官破音惊呼'你过关了'、全场死寂的瞬间",
+        "highlight_quotes": ["这个顾清汐，真的只有炼气一层？", "我选尼玛个大头鬼！", "这样简单通过考核的人，前所未有！"],
+        "intensity": 4
+      }]
+    },
+    {
+      "book_id": "8616489", "window": "14-16",
+      "events": [{
+        "event_type": "强强对峙", "type_suggestion": null,
+        "location": "第15-16章，邪修以人骨笛音波攻击神魂、顾清汐用扩音法宝反制处",
+        "characters": ["顾清汐", "音修邪修", "徐宝珠"],
+        "one_line_summary": "考核幻境里音修邪修用人骨笛音波震慑全场神魂，女主反用扩音法宝以音波反制、带众人反杀邪修",
+        "required_context": "考核众人被音修邪修的笛声攻击神魂、几近崩溃。",
+        "not_standalone": false,
+        "info_gap_potential": "读者已知女主有奇效扩音法宝、能以彼之道反制；其他考生只能挨打——反制反差",
+        "breakpoint_suggestion": "停在邪修被女主音波反震、眩晕坠落的瞬间",
+        "highlight_quotes": ["这可真是杀敌一千自损八百", "顾清汐这孩子对音律很有心得"],
+        "intensity": 3
+      }]
+    },
+    {
+      "book_id": "8616489", "window": "18-19",
+      "events": [{
+        "event_type": "甜宠", "type_suggestion": null,
+        "location": "第18-19章，狂拽师父莫天宸收徒、六师兄陆天瑜争着护宠处",
+        "characters": ["顾清汐", "莫天宸", "陆天瑜"],
+        "one_line_summary": "惊艳全场的女主被天清宗最强剑修莫天宸亲自收徒、六个天才师兄争相宠护，从人人可欺的废柴一跃成被捧在手心的小师妹",
+        "required_context": "女主此前是被卖去替嫁、人人可欺的废柴。",
+        "not_standalone": false,
+        "info_gap_potential": "读者已知她实力深藏；师门只当捡到宝似的宠她——身份逆转的甜宠落差",
+        "breakpoint_suggestion": "停在最强师父亲自带她御剑、抢着不让六师兄带的宠溺瞬间",
+        "highlight_quotes": ["你可愿意拜我为师？为师必倾囊相授", "小师妹果然是最好的！"],
+        "intensity": 3
+      }]
+    }
+  ]
+}

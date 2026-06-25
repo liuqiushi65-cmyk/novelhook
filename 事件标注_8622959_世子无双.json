@@ -1,0 +1,342 @@
+{
+  "_meta": {
+    "tool": "工具二_滑窗事件标注",
+    "book_title": "8622959_世子无双",
+    "channel_genre": "男频-通用",
+    "scanned_range": "前 5 窗（自动导入）",
+    "window_params": "5章/窗，重叠1章",
+    "collected_at": "2026-06-21",
+    "scan": {
+      "windows": 5,
+      "failed": 1,
+      "ok": 4,
+      "raw_events": 15,
+      "sample_error": "Expecting ',' delimiter: line 1 column 193 (char 192)｜输出片段: ```json {\"window\":\"17-20\",\"events\":[{\"event_type\":\"身份揭露\",\"type_suggestion\":null,\"location\":\"第19章,'是唐王，唐王率领八百骑从雁门关，一路杀到了地斤泽'附近\",\"characters\":[\"李湛\",\"李天赐\",\"独孤敬\"],\""
+    }
+  },
+  "events": [
+    {
+      "event_type": "金手指觉醒",
+      "type_suggestion": null,
+      "location": "第7章,'叮！恭喜宿主，思想钢印成功植入目标人物'附近",
+      "characters": [
+        "李湛",
+        "申屠忠"
+      ],
+      "one_line_summary": "被判死刑的废物皇子，对着刺来的剑微微一笑，杀手头目当场跪地臣服",
+      "required_context": "废物皇子被流放，途中遭秘卫围杀，剑已刺到半拳距离",
+      "not_standalone": false,
+      "info_gap_potential": "观众不知李湛有思想钢印系统，只看到剑停在半空、杀手跪地，信息差极强；申屠忠和围观众人同样不知原因，恐惧与茫然的反应放大悬念",
+      "breakpoint_suggestion": "停在'眼看那道凶狠的剑锋，就要没入李湛的心脏，却在距离只有半拳之遥的刹那，戛然而止'——剑悬空未落的瞬间",
+      "highlight_quotes": [
+        "你杀不了我！任何人，都杀不了我！",
+        "叮！恭喜宿主，思想钢印成功植入目标人物。",
+        "上一刻还杀气腾腾的秘卫首领居然'噗通'一声，推金山，倒玉柱，跪倒在李湛面前。"
+      ],
+      "intensity": 5,
+      "window": "5-9"
+    },
+    {
+      "event_type": "金手指觉醒",
+      "type_suggestion": null,
+      "location": "第10章,'李湛已经连杀数人'附近",
+      "characters": [
+        "李湛",
+        "申屠忠",
+        "柳清雪",
+        "彭豹",
+        "叛变秘卫"
+      ],
+      "one_line_summary": "人人以为是废物的皇子，突然以一敌十屠杀精锐秘卫，如入无人之境",
+      "required_context": "废物皇子被流放途中，随行秘卫趁夜叛变，准备杀人劫色",
+      "not_standalone": false,
+      "info_gap_potential": "观众/读者已知李湛穿越觉醒，但杨妃、柳清雪、彭豹、秘卫全员以为他是真废物；双重信息差叠加",
+      "breakpoint_suggestion": "停在柳清雪说'这废物不就是想在我面前表现自己'下一秒——李湛已经连杀数人，画面切换",
+      "highlight_quotes": [
+        "你们一起上吧！",
+        "李湛一首持刀，一首持长槊，如入无人之境，杀得一群秘卫血流成河",
+        "她们简直怀疑眼前这个李湛，就是个假冒的"
+      ],
+      "intensity": 5,
+      "window": "9-13"
+    },
+    {
+      "event_type": "金手指觉醒",
+      "type_suggestion": null,
+      "location": "第16章,'思想钢印植入进度，68%……70%……73%'附近",
+      "characters": [
+        "李湛",
+        "野利善"
+      ],
+      "one_line_summary": "李湛对西夏最强部落主野利善使用思想钢印，刚才还要砍他脑袋的枭雄瞬间跪地称臣，五万铁骑拱手相让",
+      "required_context": "废物皇子李湛带八百骑深入草原，已收服一个部落，现只身入虎穴见西夏最强部落主野利善借兵",
+      "not_standalone": false,
+      "info_gap_potential": "观众知道李湛有思想钢印金手指，野利善和帐内刀斧手完全不知，形成极强信息差；野利善从'砍头'到'跪地'的反转发生在同一场景内",
+      "breakpoint_suggestion": "停在'给我砍下这个齐人的脑袋'——野利善怒吼、刀斧手涌出的瞬间，让观众以为李湛必死",
+      "highlight_quotes": [
+        "跟我合作，是你的荣幸。",
+        "野利善，你不要自误。",
+        "野利善有眼无珠，请唐王恕罪！"
+      ],
+      "intensity": 5,
+      "window": "13-17"
+    },
+    {
+      "event_type": "隐忍爆发",
+      "type_suggestion": null,
+      "location": "第1章,'母妃，不要求他！'附近",
+      "characters": [
+        "李湛",
+        "李天赐",
+        "杨妃"
+      ],
+      "one_line_summary": "穿越废物皇子当庭怒斥皇帝：你凭什么羞辱我母妃，你有什么资格做天子",
+      "required_context": "九皇子被诬陷强奸杀人，母妃跪地求情反被皇帝当众羞辱出身卑贱",
+      "not_standalone": false,
+      "info_gap_potential": "读者知道李湛已穿越、内心清醒，满朝文武和皇帝都以为他还是那个懦弱废物皇子，反差极大",
+      "breakpoint_suggestion": "停在'你，有什么资格做天子，做天下万民的表率？'——大殿死寂，皇帝青筋暴起的瞬间",
+      "highlight_quotes": [
+        "母妃，不要求他！",
+        "你凭什么这么羞辱我母妃！",
+        "你身为一个丈夫，竟当着满朝文武的面，羞辱自己的妻子！你，有什么资格做天子，做天下万民的表率？"
+      ],
+      "intensity": 4,
+      "window": "1-5"
+    },
+    {
+      "event_type": "众叛亲离",
+      "type_suggestion": null,
+      "location": "第2章,'我们走！'附近",
+      "characters": [
+        "李湛",
+        "李天赐",
+        "杨妃"
+      ],
+      "one_line_summary": "废物皇子当众宣布与皇室恩断义绝，带母妃拂袖离开金銮殿",
+      "required_context": "皇帝判流放凉州，李湛认定父亲借刀杀人，心中幻想彻底破灭",
+      "not_standalone": false,
+      "info_gap_potential": "读者知道凉州是借刀杀人之局，皇帝和百官以为这是废物的冲动之举，实则是穿越者的清醒决断",
+      "breakpoint_suggestion": "停在杨妃含泪一拜'谢陛下放我与儿自由'——母子二人头也不回走出金銮殿，皇帝气得浑身发抖",
+      "highlight_quotes": [
+        "从今往后，我不再是你李天赐的儿子，也与你大齐皇室没有任何关系",
+        "我们就算沿街乞讨，也不愿寄人篱下，含冤受辱",
+        "谢陛下放我与儿自由！"
+      ],
+      "intensity": 4,
+      "window": "1-5"
+    },
+    {
+      "event_type": "打脸反杀",
+      "type_suggestion": null,
+      "location": "第7章,'申屠忠愿意誓死追随唐王'附近",
+      "characters": [
+        "李湛",
+        "申屠忠",
+        "柳清雪",
+        "杨妃"
+      ],
+      "one_line_summary": "皇帝亲军秘卫整队跪地，对着人人喊废物的皇子高呼效忠",
+      "required_context": "秘卫奉命诛杀废物皇子，柳清雪家奴被屠尽，众人以为李湛必死",
+      "not_standalone": false,
+      "info_gap_potential": "柳清雪等人眼中李湛是懦夫废物，却亲眼目睹秘卫集体变节跪拜，认知崩塌；读者已知思想钢印，角色全程懵逼，双层信息差",
+      "breakpoint_suggestion": "停在柳清雪'下意识的闭上了眼睛，脸上满是绝望之色'后紧接着'且慢！'一声喝止——从绝望到逆转的情绪断崖",
+      "highlight_quotes": [
+        "且慢！",
+        "你杀不了我！任何人，都杀不了我！",
+        "申屠忠，愿意誓死追随唐王。"
+      ],
+      "intensity": 4,
+      "window": "5-9"
+    },
+    {
+      "event_type": "打脸反杀",
+      "type_suggestion": null,
+      "location": "第11章,'这怎么……怎么可能'附近",
+      "characters": [
+        "柳清雪",
+        "李湛"
+      ],
+      "one_line_summary": "极度鄙夷李湛的柳清雪，亲眼目睹废物丈夫以一敌十后，怀疑眼前人是假冒的",
+      "required_context": "柳清雪是京城第一美人，被迫嫁给废物皇子，全程鄙视他",
+      "not_standalone": false,
+      "info_gap_potential": "柳清雪不知李湛已觉醒，她的鄙夷与现实形成极致反差；'小丑是她自己'的自我认知崩塌",
+      "breakpoint_suggestion": "停在柳清雪断言'这废物坚持不了三秒'——下一秒尸横遍野",
+      "highlight_quotes": [
+        "这个李湛肯定是申屠忠化妆假扮的",
+        "原来，小丑居然是她自己",
+        "她发现自己错了"
+      ],
+      "intensity": 4,
+      "window": "9-13"
+    },
+    {
+      "event_type": "隐忍爆发",
+      "type_suggestion": null,
+      "location": "第12章,客栈设伏独孤雁一节",
+      "characters": [
+        "李湛",
+        "独孤雁",
+        "申屠忠"
+      ],
+      "one_line_summary": "李湛提前用无色无味软筋散放倒两百精锐秘卫，大摇大摆推门而入，反将追捕者一网打尽",
+      "required_context": "皇帝派第三卫两百精锐追捕李湛，众人以为李湛在逃跑",
+      "not_standalone": false,
+      "info_gap_potential": "秘卫以为在追猎废物，实则已落入圈套；读者知道李湛买了软筋散设伏，秘卫毫不知情",
+      "breakpoint_suggestion": "停在秘卫们嚣张嘲讽'废物皇子能逃出手掌心'——门外掌声响起",
+      "highlight_quotes": [
+        "啪啪啪！",
+        "这无色无味软筋散，挺好用的",
+        "怎么可能，我怎么可能中毒？"
+      ],
+      "intensity": 4,
+      "window": "9-13"
+    },
+    {
+      "event_type": "身份揭露",
+      "type_suggestion": null,
+      "location": "第17章,'这个九皇子，伪装得太深，心机也太可怕了'附近",
+      "characters": [
+        "独孤雁",
+        "李湛"
+      ],
+      "one_line_summary": "奉命追杀李湛的秘卫指挥使独孤雁亲眼目睹'废物皇子'以八百骑横扫西夏、兵临王城，彻底颠覆对他的认知",
+      "required_context": "独孤雁是皇帝的秘卫头目，一路跟踪李湛，始终认为他是废物皇子在苟延残喘",
+      "not_standalone": false,
+      "info_gap_potential": "读者早已知道李湛的真实实力，独孤雁此刻才震惊揭晓，形成延迟信息差；同时引出楚王与李湛的对比反转",
+      "breakpoint_suggestion": "停在独孤雁看着王城下漫天党项铁骑、喃喃'伪装得太深'的特写，配上城下攻城的轰鸣声",
+      "highlight_quotes": [
+        "这个九皇子，伪装得太深，心机也太可怕了。",
+        "那废物皇子有这本事？",
+        "试问天下，可找得出第二个？"
+      ],
+      "intensity": 4,
+      "window": "13-17"
+    },
+    {
+      "event_type": "隐忍爆发",
+      "type_suggestion": null,
+      "location": "第17章,'谁说我要撤兵……接下来，交给我'附近",
+      "characters": [
+        "李湛",
+        "诸葛瑜",
+        "野利善"
+      ],
+      "one_line_summary": "攻城受挫、众将劝撤之际，李湛独自披三层重甲亲自登城，以一人之力撕开西夏王城防线",
+      "required_context": "李湛带五万党项军攻打西夏王城，两小时损兵五千，众将士气崩溃纷纷请求撤退",
+      "not_standalone": false,
+      "info_gap_potential": "读者知道李湛武力逆天，守城党项军和劝退的将领完全不知道他一个人能打穿城头，反差极大",
+      "breakpoint_suggestion": "停在李湛独自站上城头、百余守军蜂拥围攻的瞬间——'围攻李湛的守军，不下百人，里三层外三层'",
+      "highlight_quotes": [
+        "谁说我要撤兵？接下来，交给我。",
+        "不怕死的跟我来，赐甲！",
+        "手中长刀一挥，就是一片鲜血喷涌。"
+      ],
+      "intensity": 4,
+      "window": "13-17"
+    },
+    {
+      "event_type": "强强对峙",
+      "type_suggestion": null,
+      "location": "第5章,'你心胸狭隘，行为下流'附近",
+      "characters": [
+        "李湛",
+        "李坚"
+      ],
+      "one_line_summary": "落魄草民李湛当面点破晋王是幕后黑手，讥讽其'没有那个命坐天下'，随后策马溅泥扬长而去",
+      "required_context": "晋王在城门外以送行为名奚落李湛，李湛已认定昨夜陷害出自其手",
+      "not_standalone": false,
+      "info_gap_potential": "读者已知晋王是幕后黑手且刚碾死蚂蚁暗示杀机，晋王以为李湛是任人拿捏的废物，实则被当面戳穿",
+      "breakpoint_suggestion": "停在彭豹扬蹄溅泥、晋王王袍尽污、脸色阴沉至极——家奴做出抹脖子手势的一刻",
+      "highlight_quotes": [
+        "你放一个万个心，这大齐的天下，送我我都不要，不过，你想坐这个天下，怕也没有那个命。",
+        "你心胸狭隘，行为下流，容不天下人，天下人也同样容不得你。"
+      ],
+      "intensity": 3,
+      "window": "1-5"
+    },
+    {
+      "event_type": "强强对峙",
+      "type_suggestion": null,
+      "location": "第5章,'你心胸狭隘，行为下流，容不天下人'附近",
+      "characters": [
+        "李湛",
+        "李坚"
+      ],
+      "one_line_summary": "被流放的废物皇子当面骂晋王下流无耻，马蹄扬泥溅满王袍扬长而去",
+      "required_context": "晋王以送行为名来奚落落魄的李湛，实为幕后黑手",
+      "not_standalone": false,
+      "info_gap_potential": "读者已知晋王是昨夜陷害幕后主使，晋王却以为李湛不知情，李湛一句'你心胸狭隘'直接点破，晋王脸色骤变",
+      "breakpoint_suggestion": "停在'马蹄扬起，掀起一片泥泞'溅满晋王王袍——视觉冲击最强的羞辱瞬间",
+      "highlight_quotes": [
+        "你心胸狭隘，行为下流，容不天下人，天下人也同样容不得你。",
+        "燕雀安知鸿鹄之志哉，本王懒得与你这种贱民多费口舌！",
+        "李坚始料未及，差点被撞翻。看着自己这王袍上溅满的泥巴，脸色阴沉到了极点。"
+      ],
+      "intensity": 3,
+      "window": "5-9"
+    },
+    {
+      "event_type": "虐点暴击",
+      "type_suggestion": null,
+      "location": "第9章,李天赐'失去一个算什么'附近",
+      "characters": [
+        "李天赐",
+        "柳长卿"
+      ],
+      "one_line_summary": "父亲当着外臣的面说亲儿子死了反而省心，还嘲讽他哗众取宠",
+      "required_context": "李湛已被流放，途中遭遇杀手，柳长卿入宫求情",
+      "not_standalone": false,
+      "info_gap_potential": "读者已知李湛其实有大志向且已收服秘卫，皇帝却还在嘲讽他是废物哗众取宠，认知错位制造强烈反差爽感",
+      "breakpoint_suggestion": "停在'死了，朕倒省心了'——父亲对儿子最冷血的一句话",
+      "highlight_quotes": [
+        "朕的儿子多了，失去一个算什么？",
+        "死了，朕倒省心了。",
+        "想忽悠朕，他还太嫩了点！"
+      ],
+      "intensity": 3,
+      "window": "5-9"
+    },
+    {
+      "event_type": "身份揭露",
+      "type_suggestion": null,
+      "location": "第13章,'舅舅在上，外甥李湛'附近",
+      "characters": [
+        "杨靖",
+        "李湛"
+      ],
+      "one_line_summary": "被全天下认为凶多吉少的废物皇子，突然现身舅舅杨无敌军营，准备借兵反攻党项",
+      "required_context": "杨靖是代州铁骑统帅，正为下落不明的姐姐外甥痛苦自责，按兵不动",
+      "not_standalone": false,
+      "info_gap_potential": "杨靖以为外甥凶多吉少，李天赐以为逆子在逃窜，只有观众知道李湛已有完整计划直奔军营",
+      "breakpoint_suggestion": "停在杨靖看信后'快，将人带进来见我'的大吼——切换李湛走入大营",
+      "highlight_quotes": [
+        "舅舅在上，外甥李湛……",
+        "快，将人带进来见我！",
+        "堂堂八尺男儿，居然泪流满面"
+      ],
+      "intensity": 3,
+      "window": "9-13"
+    },
+    {
+      "event_type": "强强对峙",
+      "type_suggestion": null,
+      "location": "第14章,'你想做皇帝……那就夺天下'附近",
+      "characters": [
+        "李湛",
+        "杨靖"
+      ],
+      "one_line_summary": "舅舅杨靖当面逼问'你想做皇帝'，已被废黜皇子身份的李湛平静回答'那就夺天下'，震得名将无言",
+      "required_context": "李湛被皇帝废黜皇子身份发配边疆，只身来到舅舅代州军营借兵，身份是通缉逃犯",
+      "not_standalone": false,
+      "info_gap_potential": "杨靖以为外甥最多想自保或复仇，李湛的回答远超预期；读者此时已知李湛的系统能力，杨靖完全不知",
+      "breakpoint_suggestion": "停在杨靖问出'你想做皇帝'后的沉默空白，让观众等待李湛的回答",
+      "highlight_quotes": [
+        "你想做皇帝？",
+        "为什么不呢？",
+        "那就夺天下！"
+      ],
+      "intensity": 3,
+      "window": "13-17"
+    }
+  ]
+}

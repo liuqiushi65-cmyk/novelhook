@@ -1,0 +1,126 @@
+{
+  "_meta": {
+    "tool": "工具二_滑窗事件标注",
+    "book_id": "8854859",
+    "book_title": "驭房有术",
+    "author": "铁锁",
+    "channel_genre": "男频-都市玄术",
+    "scanned_range": "第1-20章（约4.3万字，疑为第一卷/节选）",
+    "window_params": "5章/窗，相邻窗重叠1章；单窗约11k字",
+    "collected_at": "2026-06-13",
+    "dedup_note": "跨窗重复事件已按 location 去重，每个事件只列在其主窗口、保留更高 intensity。intensity<3 的暧昧/日常铺垫（如第11-12章洗脚、第15章撒娇）按规则不输出。",
+    "candidate_count": 6,
+    "top_scenes": "全书级名场面（intensity 5）：第9-10章 林海打赌阻挠卖房反赔5万、第19-20章 仙人跳设局反被正房暴打。",
+    "verify_note": "抽查：所有 highlight_quotes 均逐字摘录自原文；required_context 均≤50字。"
+  },
+  "windows": [
+    {
+      "book_id": "8854859",
+      "window": "1-5",
+      "events": [
+        {
+          "event_type": "众叛亲离",
+          "type_suggestion": null,
+          "location": "第5章，'除了眼镜妹苏虹之外，其他的业务员全都表示要跳槽'附近",
+          "characters": ["林海", "侯兴财", "杨颖", "韩艳艳"],
+          "one_line_summary": "销售王林海带两名心腹和全部业务员被对面安美中介当场挖走、收红包、羞辱杨颖，搬空了她濒临倒闭的中介",
+          "required_context": "杨颖是濒临倒闭的房产中介老板，林海是她最依赖的销售冠军。",
+          "not_standalone": false,
+          "info_gap_potential": "读者已知杨颖几乎一无所有、月底交不上房租，而搬空她的人还笃定她必关门——为后续反杀埋反差。",
+          "breakpoint_suggestion": "停在韩艳艳撂下'等我们走后，看你怎么办'、众人跟着侯兴财扬长而去、中介只剩三人死寂的瞬间。",
+          "highlight_quotes": ["你当海哥是傻子呀！", "等我们走后，看你怎么办！", "除了眼镜妹苏虹之外，其他的业务员全都表示要跳槽"],
+          "intensity": 3
+        }
+      ]
+    },
+    {
+      "book_id": "8854859",
+      "window": "5-9",
+      "events": [
+        {
+          "event_type": "金手指觉醒",
+          "type_suggestion": null,
+          "location": "第8章，'他举起镜子，冲着太阳的方向，喊了一声，破！'附近",
+          "characters": ["张禹"],
+          "one_line_summary": "张禹咬破手指画破煞符，破掉邪门房子的'日晕煞'，让闷热到没人能住的房子瞬间清爽通风",
+          "required_context": "张禹是会风水玄术的乡下青年，这套房子因闷热不通风一直卖不掉。",
+          "not_standalone": false,
+          "info_gap_potential": "读者已知房子异变是张禹用符咒所为，客户和对手中介全被蒙在鼓里——制造'他到底做了什么'的悬念。",
+          "breakpoint_suggestion": "停在张禹举镜喊'破'、镜面咔一声裂开、微风灌入的瞬间。",
+          "highlight_quotes": ["他举起镜子，冲着太阳的方向，喊了一声，'破！'", "一面完整的圆镜竟然在张禹的手中裂开，玻璃碎片掉了一地"],
+          "intensity": 3
+        }
+      ]
+    },
+    {
+      "book_id": "8854859",
+      "window": "9-13",
+      "events": [
+        {
+          "event_type": "打脸反杀",
+          "type_suggestion": null,
+          "location": "第10章，'林海紧随其后，可是一进去，他当时就愣住了'附近",
+          "characters": ["林海", "张禹", "马小芬", "杨颖"],
+          "one_line_summary": "林海当众打赌阻挠客户买房、扬言'不属实怎么样都行'，结果被张禹暗中破煞的房子清爽如常，被客户抓住把柄逼赔5万装修费",
+          "required_context": "林海是刚跳槽走、处处打压杨颖的销售王，那套房子原本闷热邪门。",
+          "not_standalone": false,
+          "info_gap_potential": "读者已知房子的'邪门'已被张禹暗中破解，林海却还笃定能当众拆台——他越自信，打脸越狠。",
+          "breakpoint_suggestion": "停在林海推门进屋、本以为闷热难当却清爽如常、当场'目瞪口呆'的瞬间（或马小芬伸手'拿钱来'逼赔5万处）。",
+          "highlight_quotes": ["要是跟我说的不一样，你让我怎么样，我就怎么样！", "林海紧随其后，可是一进去，他当时就愣住了", "那好，拿钱来！"],
+          "intensity": 5
+        }
+      ]
+    },
+    {
+      "book_id": "8854859",
+      "window": "13-17",
+      "events": [
+        {
+          "event_type": "金手指觉醒",
+          "type_suggestion": null,
+          "location": "第14章，'才过十二点的时候，达到了三十桌'附近",
+          "characters": ["张禹", "孙建民", "收银员"],
+          "one_line_summary": "张禹用观气术找出真正财神位、重摆收银台，把冷清到要转让的火锅店一下午变成三十桌爆满",
+          "required_context": "张禹是会风水的中介新人，这家火锅店生意差到老板要亏本转让。",
+          "not_standalone": false,
+          "info_gap_potential": "读者已知爆满是张禹改风水所致，员工却怀疑是'托儿'——真相与众人猜测的反差。",
+          "breakpoint_suggestion": "停在原本嘲笑他的收银员看着满店客人、喃喃'不会真这么灵吧'的瞬间。",
+          "highlight_quotes": ["这小子不会是神仙吧", "才过十二点的时候，达到了三十桌", "不会真这么灵吧"],
+          "intensity": 3
+        },
+        {
+          "event_type": "打脸反杀",
+          "type_suggestion": null,
+          "location": "第16章，'那就是，我这个火锅店不兑了'附近",
+          "characters": ["孙建民", "林海", "侯兴财", "石先生", "张禹"],
+          "one_line_summary": "林海刚带客户上门要兑火锅店，店老板却当众宣布'不兑了'、专程谢张禹塞6万，林海的大客户被耍翻脸气走",
+          "required_context": "张禹帮火锅店改风水让生意爆好，林海抢着接这单要兑给客户。",
+          "not_standalone": false,
+          "info_gap_potential": "读者已知是张禹改风水让老板舍不得兑，林海和侯兴财蒙在鼓里、还以为单子稳了——反转打脸。",
+          "breakpoint_suggestion": "停在孙建民当众说'我这个火锅店不兑了'、转身越过林海径直去谢张禹的瞬间。",
+          "highlight_quotes": ["那就是，我这个火锅店不兑了", "张老弟，我今天专程就是来找你的。真是谢谢你了", "林海，你们这是什么意思呀？店还兑不兑了？"],
+          "intensity": 4
+        }
+      ]
+    },
+    {
+      "book_id": "8854859",
+      "window": "17-20",
+      "events": [
+        {
+          "event_type": "打脸反杀",
+          "type_suggestion": null,
+          "location": "第20章，'我说怎么嫌我回来早了！……还敢背着老娘，卖我陪嫁的房子！'附近",
+          "characters": ["胖女人（正房）", "少妇", "大汉", "张禹"],
+          "one_line_summary": "少妇仙人跳设局诬陷张禹非礼、大汉冲进来讹诈，没想到房子真正的女主人（正房）突然回家，当场拆穿并暴打卖房的奸夫和勾汉子的少妇",
+          "required_context": "少妇假称卖房把张禹骗到家、设仙人跳栽赃他非礼，大汉闯入讹诈。",
+          "not_standalone": false,
+          "info_gap_potential": "张禹与读者都不知这房子是大汉拿正房（胖老婆）陪嫁的房设的局；正房杀回是所有人都没料到的绝境翻盘式反转。",
+          "breakpoint_suggestion": "停在胖老婆跨进门、揪住大汉衣领一记响亮耳光、骂'我不在家这两天你造反了'的瞬间。",
+          "highlight_quotes": ["强女干呀！有人耍流氓！救命呀！", "我说怎么嫌我回来早了！他么的，我不在家的这两天，你是造反了呀！还敢背着老娘，卖我陪嫁的房子！", "这耳光着实响亮，将汉子打的一个趔趄"],
+          "intensity": 5
+        }
+      ]
+    }
+  ]
+}
